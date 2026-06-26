@@ -1,0 +1,41 @@
+name: Bug report
+description: Reporta un problema reproducible
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción
+      description: ¿Qué pasó?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamiento esperado
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Pasos para reproducir
+      placeholder: |
+        1. Ejecuté ...
+        2. Abrí ...
+        3. Observé ...
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Hardware / entorno
+      placeholder: Raspberry Pi, cámara, HAT, versión OS, iluminación, pista...
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs o evidencia
+      render: text
+    validations:
+      required: false

@@ -1,0 +1,11 @@
+{
+  "name": "giro_izquierda",
+  "dsL": 0.686,
+  "dsR": 0.835,
+  "pose": {
+    "x": 0.548,
+    "y": 0.336,
+    "theta_deg": 99.5
+  },
+  "speed": 0.3
+}

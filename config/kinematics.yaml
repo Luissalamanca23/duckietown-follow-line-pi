@@ -1,0 +1,8 @@
+# Cinemática inversa + geometría de odometría. Re-calibrado por tools/.
+baseline: 0.0859437 # m, separación entre ruedas (odometría θ + comando)
+wheel_diameter: 0.0605227 # m, diámetro REAL de rueda (odometría distancia)
+radius: 0.0318   # m, radio del camino de COMANDO (ficticio, lo absorben gain/k)
+gain: 1        # ganancia global de velocidad
+trim: 0.0656358 # corrección de asimetría izquierda/derecha
+k: 18.2982  # escala de duty (duty = omega_rueda * (gain±trim)/k)
+limit: 1        # saturación de duty [-limit, limit]

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Preguntas generales
+    url: https://github.com/Luissalamanca23/duckietown-follow-line-pi/discussions
+    about: Usa Discussions para dudas abiertas cuando esté habilitado.

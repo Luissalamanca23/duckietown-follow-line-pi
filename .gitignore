@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Runtime state / robot-specific calibration overrides
+config/runtime.json
+*.log
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+.claude/
+
+# Large local captures
+captures/
+recordings/
+*.mp4
+*.mov
+*.avi

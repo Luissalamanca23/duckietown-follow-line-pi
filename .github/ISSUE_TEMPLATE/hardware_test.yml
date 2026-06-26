@@ -1,0 +1,30 @@
+name: Hardware test report
+description: Comparte resultados de una prueba en robot real
+labels: [hardware, testing]
+body:
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup
+      placeholder: Raspberry Pi, cámara, HAT, pista, iluminación, batería...
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Comando ejecutado
+      render: bash
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Resultado observado
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidencia / enlaces / logs
+    validations:
+      required: false

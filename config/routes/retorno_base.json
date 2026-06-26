@@ -1,0 +1,5 @@
+{
+  "route_name": "retorno_base",
+  "description": "Desafio 1: ruta predefinida de RETORNO a la base 'I'. El equipo mapea la secuencia de giros que trae el robot de vuelta desde la zona de inspeccion. La PARADA real la dispara el QR fisico de la base (nombre_punto='I'), no el largo de esta lista: si se acaba antes de ver 'I', cruza recto y sigue buscando el marcador. Comandos validos: straight | left | right.",
+  "commands": ["straight", "straight", "straight"]
+}

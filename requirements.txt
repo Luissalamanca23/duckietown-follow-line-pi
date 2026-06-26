@@ -1,0 +1,7 @@
+# Optional pip dependencies for development environments.
+# On Raspberry Pi OS/Debian, prefer installing hardware/OpenCV packages with apt
+# as documented in README.md.
+numpy
+Pillow
+smbus2
+pyzbar

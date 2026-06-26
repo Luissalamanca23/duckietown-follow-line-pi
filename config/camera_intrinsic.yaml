@@ -1,0 +1,18 @@
+# Calibración intrínseca de cámara, copiada del dts de Duckietown
+# (raspberry_pi_arm64v8/.../calibrations/camera_intrinsic/default.yaml).
+# Resolución 640x480 = la de camstream.py (IMX708). Solo se usa para
+# undistort OPCIONAL (Phase 2.5 / ground projection). El MVP NO la necesita.
+image_width: 640
+image_height: 480
+camera_matrix:
+  rows: 3
+  cols: 3
+  data: [307.7379294605756, 0, 329.692367951685,
+         0, 314.9827773443905, 244.4605588877848,
+         0, 0, 1]
+distortion_model: plumb_bob
+distortion_coefficients:
+  rows: 1
+  cols: 5
+  data: [-0.2565888993516047, 0.04481160508242147,
+         -0.00505275149956019, 0.001308569367976665, 0]

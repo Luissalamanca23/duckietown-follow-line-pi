@@ -1,0 +1,5 @@
+{
+  "route_name": "basic_route",
+  "description": "Ruta basica: secuencia de acciones en cada interseccion (linea roja). Comandos validos: straight | left | right.",
+  "commands": ["straight", "right", "right", "straight"]
+}
